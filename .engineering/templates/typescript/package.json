@@ -30,13 +30,13 @@
   },
   "overrides": {
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.8"
+      "minimatch": "11.0.11"
     },
     "eslint": {
-      "minimatch": "11.0.8"
+      "minimatch": "11.0.11"
     },
     "@eslint/config-array": {
-      "minimatch": "11.0.8"
+      "minimatch": "11.0.11"
     }
   }
 }
