@@ -3,14 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Investment Research &amp; Three-Site Business Plan | Charlotte Polo Club</title>
-  <meta name="description" content="Charlotte Polo Club investment research: compare three sites, development costs, horse care, demand, operating cash flow and the experience-center business case." />
+  <title>Camden Pitch &amp; Investment Research | Charlotte Polo Club</title>
+  <meta name="description" content="Explore the Charlotte to Camden polo proposal, model a weekend or season, review property research and compare Charlotte facility sites." />
   <meta name="research-release" content="2026-09-24-investment-r1" />
+  <meta name="robots" content="noindex, nofollow" />
   <link rel="canonical" href="https://charlottepolo.com/investors/" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <link rel="stylesheet" href="/style.css?v=20260921r3" />
   <link rel="stylesheet" href="/property-research.css?v=20260921r3" />
   <link rel="stylesheet" href="/investor-plan.css?v=20260924r1" />
+  <link rel="stylesheet" href="/investors/camden.css?v=20261224a" />
 </head>
 <body class="investors-page">
   <a href="#main" class="research-skip-link">Skip to research</a>
@@ -27,8 +29,8 @@
   <main id="main">
     <section class="investor-lock section" id="investorLock">
       <div class="wrap investor-lock-wrap"><div class="investor-lock-card">
-        <p class="section-kicker">Investor Research</p><h1>Investor Portal</h1>
-        <p class="lead">A polo-led experience center: three-site comparison, financial modeling, build and horse-care costs, and acquisition diligence.</p>
+        <p class="section-kicker">Charlotte Polo Club</p><h1>Investor Portal</h1>
+        <p class="lead">Explore the Charlotte to Camden pitch, test a polo weekend, and review properties in Camden, on Lake Wateree and near Charlotte.</p>
         <form class="investor-code-form" id="investorCodeForm">
           <label for="investorCode">Access Code</label><input id="investorCode" type="password" placeholder="Enter access code" autocomplete="off" required />
           <button class="button button-primary full-width" type="submit">Open research</button>
@@ -39,6 +41,105 @@
       </div></div>
     </section>
     <section class="investor-dashboard" id="investorDashboard" hidden>
+      <div id="camdenRoom" aria-label="Charlotte to Camden" role="region">
+        <div class="roomIntro" id="roomIntro">
+          <h2>From Charlotte to Camden</h2>
+          <p>A proposed polo weekend for six riders and six guests, a five-date season and a closer look at property in Camden and on Lake Wateree.</p>
+          <p>Opening the pitch… <a href="#investmentPlan">Jump to the Charlotte facility model</a></p>
+        </div>
+        <div id="camdenApp" hidden>
+          <div class="navbar"><nav aria-label="Pitch room">
+          <button data-go="story" aria-pressed="true">Pitch<span class="wideword"> deck</span></button><button data-go="weekend">Weekend<span class="wideword"> model</span></button><button data-go="season">Season<span class="wideword"> budget</span></button><button data-go="maproom"><span class="wideword">Property </span>Map</button><button data-go="research">Research</button><a class="ccJump" href="#ccFacility">Charlotte sites ↓</a>
+          </nav></div>
+          <div class="ccbody">
+          <section id="story">
+          <div class="head between"><div><div class="eyebrow">Investor portal &nbsp; / &nbsp; December 2026</div><h1>From Charlotte to Camden</h1></div><div class="bar"><select id="playlist" aria-label="Pitch length"><option value="all">Full deck · 46 slides</option><option value="core">Main pitch · 21 slides</option><option value="short">Quick pitch · 9 slides</option></select><button id="showFull">Present</button></div></div>
+          <div class="decklayout">
+          <div>
+          <div id="stage" role="group" aria-label="Pitch presentation"><img id="slideImg" width="1280" height="720" alt="Charlotte Polo Club • From Charlotte to Camden"><div id="slideBackup" hidden></div><div class="float"><button data-step="-1" aria-label="Previous slide">←</button><button data-step="1" aria-label="Next slide">→</button><button id="exitFull">Exit</button></div></div>
+          <div class="bar spaced" id="slideTools"><select id="selSlide" aria-label="Go to slide"></select><button data-step="-1" aria-label="Previous slide">←</button><button data-step="1" class="dark">Next →</button></div>
+          <div id="readout" class="note" aria-live="polite"></div>
+          <details><summary>Read slide text</summary><div id="transcript"></div></details>
+          </div>
+          <aside class="stack"><div class="pane"><div class="eyebrow">Chapters</div><div id="chapters" class="spaced"></div></div>
+          <div class="pane jump" id="jumpcard"><small>Explore the assumption</small><h3 id="prompt"></h3><button id="jumpTo"></button></div></aside>
+          </div>
+          </section>
+          <section id="weekend" hidden>
+          <div class="head"><div class="eyebrow">Discover Polo &nbsp; / &nbsp; One of five dates</div><h1>Will six pairs make the trip?</h1><p>One beginner and one companion per pair. Change a Charlotte invitation, a supplier limit or an overnight plan.</p></div>
+          <div id="presets" class="pickers"><button data-preset="0">First weekend</button><button data-preset="1">With $300 credit</button><button data-preset="2">Return at $1,150</button><button data-preset="3">One fewer riding slot</button></div>
+          <div class="compareline"><div class="between"><div><button class="textlink" data-freeze>Pin these numbers for comparison</button> <button class="textlink" style="margin-left:7px" data-thaw hidden>Clear</button></div><span class="note">This session only</span></div><div class="comparison"></div></div><div class="grid below">
+          <div class="pane scenario"><small>01 &nbsp; Charlotte Polo</small><h2>From invitation to field</h2><div id="social"></div><div id="response" aria-live="polite"></div>
+          <div class="note">The group price needs six pairs. Conversion and available slots are assumptions. The operator must separately approve each rider, mount and date.</div>
+          </div>
+          <div class="pane scenario"><small>02 &nbsp; Experiences</small><h2>Price a trip for two</h2><label class="note" for="stay">Itinerary</label><select id="stay" class="full"><option value="lake">Two lake houses · 2 nights</option><option value="hotel">Six hotel rooms · 2 nights</option><option value="day">Day trip · self-drive</option></select><div id="fees"></div>
+          <label class="toggle" id="creditRow"><input type="checkbox" id="credit"> Credit $150 per house once</label>
+          <div id="economics" aria-live="polite"></div></div>
+          <div class="pane scenario"><small>03 &nbsp; Property</small><h2>What one house earns</h2><div class="note">Illustrative operating rental, separate from the land listings. Both houses share the group equally.</div>
+          <div id="property"></div><div id="yields" aria-live="polite"></div><button class="textlink" data-go="maproom">See candidate sites →</button></div>
+          </div>
+          <div class="cols below">
+          <div class="pane"><h2>Who collects the money?</h2><p class="supp" id="costsubtitle"></p><div id="split"></div></div>
+          <div class="pane"><h2>Charlotte’s result</h2><p class="supp">One date, before shared setup and taxes</p><div id="bridge"></div></div>
+          </div>
+          <details><summary>Pricing and property assumptions</summary>
+          <p>The $395 rider price includes $225 paid directly to the polo operator. The companion pays Charlotte $125. The overnight adds $75 for dinner and $20 for provisions per person. Two houses at $450 each per night plus $150 cleaning each match six $175 hotel rooms for two nights. Travel and taxes are extra. No lodging is secured. The coordination fee applies to all twelve guests. A house credit reduces what guests pay and costs Charlotte the same amount.</p>
+          <p class="spaced">House yield uses the adjustable annual average rate, 30% variable costs and $18,000 for annual fixed costs and reserves. The separate $450 group rate is a peak pricing assumption. Incremental nights use the annual rate for comparison and exclude displaced bookings. The holding period is one year, with no borrowing, appreciation, income tax or resale. The 7% hurdle is illustrative. No specific property is represented.</p></details>
+          <div class="actions"><button class="dark" data-go="season">Carry into season →</button><button data-slide="13">Back to slide 13</button><button data-print>Print or save PDF</button></div>
+          </section>
+          <section id="season" hidden>
+          <div class="head"><div class="eyebrow">Operating budget &nbsp; / &nbsp; Five dates</div><h1>Who buys the match day?</h1><p>One match, two Discover dates and two Visiting Player dates. The weekend replaces one Discover date.</p></div>
+          <div class="compareline"><div class="between"><div><button class="textlink" data-freeze>Pin these numbers for comparison</button> <button class="textlink" style="margin-left:7px" data-thaw hidden>Clear</button></div><span class="note">This session only</span></div><div class="comparison"></div></div><div class="grid">
+          <div class="pane scenario"><small>01 &nbsp; Charlotte audience</small><h2>Sell the 20 seats once</h2>
+          <label for="buyer" class="note">Sales route</label><select id="buyer" class="full"><option value="private">One private buyer</option><option value="retail">Individual tickets</option></select>
+          <div id="pricing"></div><label class="toggle"><input type="checkbox" id="sponsor"> Add $2,000 social sponsor</label><div id="match"></div><p class="note spaced">Sponsor delivery costs $250. No signed sponsor or buyer is assumed.</p></div>
+          <div class="pane scenario"><small>02 &nbsp; Sport</small><h2>Can we deliver?</h2>
+          <div id="visit"></div><div id="check"></div>
+          <div class="note spaced">Six visiting players each need two chukkers. Twelve riding assignments per date can involve different horse rotations. Only the pro sets workloads and approves the roster.</div>
+          <button class="textlink" data-slide="31">See the visiting offer →</button></div>
+          <div class="pane scenario"><small>03 &nbsp; Season</small><h2>After setup and labor</h2><div id="seasonout" aria-live="polite"></div></div>
+          </div>
+          <details><summary>What’s included in these estimates?</summary><p>Full attendance on all five dates. The other Discover date contributes $162.90 before time. Each Visiting date contributes $308.40 before time, on $1,920 Charlotte sales with $1,480 direct cost. Six players each pay $595 including $400 to the operator, plus six $125 companions. Each of these dates uses 12 combined founder hours.</p><p class="spaced">Match costs include $10,500 fixed, $1,440 for six transfers and $3,800 for service. Reserve 5% of costs and 3% of ticket or contract receipts for processing. The match takes 32 combined hours. Add $3,000 for setup. No acquisition income is included. If any date falls short, replace its quotes and reprice before committing.</p></details>
+          <div class="actions"><button data-go="weekend">Edit weekend</button><button class="dark" data-go="maproom">Explore sites →</button><button data-print>Print or save PDF</button></div>
+          </section>
+          <section id="maproom" hidden>
+          <div class="head"><div class="eyebrow">Camden &nbsp; / &nbsp; Lake Wateree</div><h1>Where would we put money to work?</h1><p>Five property leads and four local landmarks. Advertised prices from December research. Verify availability, boundaries and operating rights.</p></div>
+          <div class="maplayout">
+          <div class="stack">
+          <div class="bar"><select id="focus" aria-label="Property or landmark"></select><button id="extent">All sites</button><button id="city">Camden</button><button id="lake">Lake</button></div>
+          <div id="map" aria-label="Map of property leads and local landmarks"></div>
+          <div class="between"><div class="note" id="mapstatus" role="status"></div><label class="toggle"><input type="checkbox" checked id="poi"> Landmarks</label></div>
+          <div class="pickers" id="quick"></div>
+          <p class="tiny">Numbered points are leads. Letters identify landmarks. All points are approximate. For routing, confirm the correct driveway or entrance. <a href="https://www.google.com/maps/search/?api=1&amp;query=609+Polo+Lane+Camden+SC+29020" target="_blank" rel="noopener">Look up Kirkwood’s event address ↗</a></p>
+          </div>
+          <div class="pane" id="siteInfo"></div>
+          </div>
+          <div class="actions"><button data-go="weekend">Test a lake stay</button><button data-slide="17">See property pitch</button><button data-print>Print or save PDF</button></div>
+          </section>
+          <section id="research" hidden>
+          <div class="head"><div class="eyebrow">Evidence &nbsp; / &nbsp; December 2026</div><h1>What backs the pitch?</h1><p>Public sources and questions for diligence. Prices, dates, site access and suppliers need direct confirmation. Links open online.</p></div>
+          <div class="bar"><input type="search" id="q" placeholder="Search by place, supplier or question" aria-label="Search research"><select id="cat" aria-label="Source category"></select><button id="resetSearch">Clear</button></div>
+          <div id="count" class="note spaced" aria-live="polite"></div><div class="cards" id="evidence"></div>
+          </section>
+          </div>
+          <div class="roomFoot">
+            <div class="shareActions">
+              <button class="dark" id="copyCamden" type="button">Copy link to this view</button>
+              <span id="copyStatus" role="status">Share the selected slide, model inputs or location. The recipient needs the portal code.</span>
+            </div>
+            <input id="shareUrl" aria-label="Link to copy" readonly hidden>
+            <a class="cc-mobile-link" href="#ccFacility">Charlotte facility research ↓</a>
+            <p>December 2026 discussion materials · Illustrative USD estimates. No commitments or investment offer. Changes do not alter the published assumptions.</p>
+          </div>
+          <div id="paper"></div>
+        </div>
+      </div>
+      <div id="ccFacility">
+        <div class="wrap">
+          <div><p>Separate feasibility study</p><h2>Charlotte facility research</h2></div>
+          <nav aria-label="Facility tools"><a href="#ip-compare">Compare three sites</a><a href="#property-pipeline">Land search</a><a href="#camdenRoom">Camden pitch ↑</a></nav>
+        </div>
+      </div>
       <div id="investmentPlan"><p class="wrap">Loading investment research and financial model…</p></div>
       <section class="investor-hero" id="property-pipeline"><div class="wrap investor-hero-inner">
         <div class="investor-hero-main"><p class="section-kicker">Investor Research</p><h2>Property Research Pipeline</h2>
@@ -106,5 +207,7 @@
   <script src="/property-research.js?v=20260921r3" defer></script>
   <script src="/investor-model.js?v=20260924r1" defer></script>
   <script src="/investor-plan.js?v=20260924r1" defer></script>
+  <script src="/investors/camden-data.js?v=20261224a" defer></script>
+  <script src="/investors/camden.js?v=20261224a" defer></script>
 </body>
 </html>

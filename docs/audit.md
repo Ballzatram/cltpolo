@@ -55,3 +55,11 @@ Native-platform and product-specific checks that were not executed remain pendin
 ## Merge-time evidence
 
 See [merge verification](merge-verification.md) for measured performance, hosted enforcement, source preservation and current coverage evidence. Residual failures/pending reviews above remain explicit; merging the adoption controls is not a conformance certificate.
+
+## Camden investor portal · 24 December 2026
+
+The existing convenience code controls presentation only. The repository and static assets are public. Server-side access control remains unresolved. Keep all private meeting records, personal contacts, draft contracts and nonpublic diligence outside this website.
+
+The edition uses a first-party deck with a 220 KB per-slide budget and a text fallback. The new data, logic and CSS together target 140 KB before compression. The linked model is a USD illustration with no booking, payment, identity or remote write path. Share links contain bounded scenario inputs and view choices. Free text and pinned comparisons stay in the current page. Test the entry form, 360–1440 px layouts, slide controls, linked estimates, invalid inputs and missing map library in current desktop Chromium and mobile Safari. Physical-device and assistive-technology checks remain open.
+
+The development lock updates filelock from 4.2.10 to 4.3.0 for the existing dependency audit. No check or exception was changed.

@@ -1,0 +1,259 @@
+/* Investor portal only. Keep inherited site and facility rules outside this component. */
+#camdenRoom {--ink:#153e35;--paper:#f8f5ed;--mint:#e6eee7;--gold:#f3ce8b;--gray:#556961;--line:#d8dfd5;--wine:#96391f;--shine:#94621f;--white:#fffef9}
+#camdenRoom * {box-sizing:border-box}
+#camdenRoom {margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,-apple-system,sans-serif}
+#camdenRoom header {background:#123d33;color:#fff9eb}
+#camdenRoom .ccbody, #camdenRoom .roomFoot, #camdenRoom nav {max-width:1220px;margin:auto;padding:0 34px}
+#camdenRoom .row, #camdenRoom .field, #camdenRoom .actions, #camdenRoom .between, #camdenRoom nav {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#camdenRoom .between, #camdenRoom .field {justify-content:space-between}
+#camdenRoom header>div {padding-block:18px}
+#camdenRoom .wordmark {font:24px Georgia,serif;letter-spacing:-.6px}
+#camdenRoom .eyebrow, #camdenRoom small {font:650 11px/1.4 system-ui;letter-spacing:1.5px;text-transform:uppercase;color:var(--shine)}
+#camdenRoom header small {color:var(--gold)}
+#camdenRoom nav {gap:24px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
+#camdenRoom nav button {background:none;border:0;border-radius:0;border-bottom:3px solid transparent;padding:16px 0 13px;color:var(--gray);white-space:nowrap;font-weight:550}
+#camdenRoom nav button[aria-pressed=true] {border-bottom-color:#9c6927;color:var(--ink)}
+#camdenRoom .navbar {background:var(--white);border-bottom:1px solid var(--line)}
+#camdenRoom button, #camdenRoom select, #camdenRoom input {font:inherit;max-width:100%;min-width:0;color:inherit}
+#camdenRoom button, #camdenRoom select, #camdenRoom input[type=search] {border:1px solid #b8c7bc;border-radius:6px;padding:9px 13px;background:var(--white);font-size:14px}
+#camdenRoom input[type=search] {min-width:0;flex:1}
+#camdenRoom button, #camdenRoom select, #camdenRoom summary, #camdenRoom a, #camdenRoom input[type=range] {cursor:pointer}
+#camdenRoom button:hover, #camdenRoom button:focus-visible {background:var(--mint)}
+#camdenRoom button:disabled {opacity:.45;cursor:default}
+#camdenRoom button.dark {background:var(--ink);color:var(--white);border-color:var(--ink)}
+#camdenRoom button.dark:hover {background:#225949}
+#camdenRoom h1, #camdenRoom h2, #camdenRoom h3, #camdenRoom p {margin:0}
+#camdenRoom h1, #camdenRoom h2, #camdenRoom h3, #camdenRoom .num, #camdenRoom .result {font:normal 34px/1.14 Georgia,serif;letter-spacing:-.55px}
+#camdenRoom h2 {font-size:24px}
+#camdenRoom h3 {font-size:20px}
+#camdenRoom .ccbody {padding-block:24px 30px}
+#camdenRoom section[hidden], #camdenRoom *[hidden] {display:none!important}
+#camdenRoom .head {margin-bottom:19px}
+#camdenRoom .head p, #camdenRoom .note, #camdenRoom .roomFoot {font-size:13px;color:var(--gray)}
+#camdenRoom .head p {margin-top:6px;font-size:14px}
+#camdenRoom .head .eyebrow {margin-bottom:5px}
+#camdenRoom .pane {background:var(--white);padding:21px;border:1px solid var(--line);border-radius:9px;min-width:0}
+#camdenRoom .grid, #camdenRoom .cols, #camdenRoom .decklayout, #camdenRoom .maplayout, #camdenRoom .cards {display:grid;gap:16px;align-items:start;grid-template-columns:repeat(3,minmax(0,1fr))}
+#camdenRoom .cols {grid-template-columns:1fr 1fr}
+#camdenRoom .decklayout {grid-template-columns:minmax(0,3fr) minmax(245px,1fr)}
+#camdenRoom .maplayout {grid-template-columns:1.52fr 1fr}
+#camdenRoom .maplayout>*, #camdenRoom .decklayout>*, #camdenRoom .cols>* {min-width:0}
+#camdenRoom .stack {display:grid;gap:14px}
+#camdenRoom .stack>* {min-width:0}
+#camdenRoom .bar {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#camdenRoom .bar select {flex:1;min-width:120px}
+#camdenRoom #slideImg {width:100%;aspect-ratio:16/9;object-fit:contain;display:block;border-radius:5px;background:#123d33}
+#camdenRoom #stage {position:relative}
+#camdenRoom #stage:fullscreen {background:#102e28;display:flex;align-items:center;justify-content:center}
+#camdenRoom #stage:fullscreen #slideImg {max-height:100vh}
+#camdenRoom #stage:fullscreen .float {position:absolute;right:12px;bottom:12px;opacity:.25;display:flex;gap:6px}
+#camdenRoom #stage:fullscreen .float:hover {opacity:1}
+#camdenRoom .float {display:none}
+#camdenRoom details {margin-top:12px;font-size:14px}
+#camdenRoom summary {color:var(--ink);font-weight:550;padding:6px 0}
+#camdenRoom #transcript p {margin:9px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+#camdenRoom .chapter {display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:11px 5px;font-size:14px}
+#camdenRoom .chapter[aria-pressed=true] {background:var(--mint)}
+#camdenRoom .chapter span {color:var(--gray);font-size:12px}
+#camdenRoom .jump {background:var(--ink);color:var(--white);border:none}
+#camdenRoom .jump small {color:var(--gold)}
+#camdenRoom .jump h3 {margin:8px 0 13px;line-height:1.3}
+#camdenRoom .jump button {color:var(--ink);background:var(--gold);border:0}
+#camdenRoom .scenario {padding-top:16px}
+#camdenRoom .scenario h2 {margin:5px 0 12px}
+#camdenRoom .field {align-items:flex-start;margin-block:10px 2px;font-size:14px}
+#camdenRoom .field b, #camdenRoom .pair b {font-weight:600;font-variant-numeric:tabular-nums}
+#camdenRoom input[type=range] {display:block;width:100%;margin:1px 0;min-height:30px;accent-color:var(--ink)}
+#camdenRoom input[type=checkbox] {accent-color:var(--ink);width:17px;height:17px;flex:none}
+#camdenRoom .toggle {display:flex;align-items:center;gap:7px;min-height:40px;font-size:14px}
+#camdenRoom .full {width:100%}
+#camdenRoom .pair {display:flex;justify-content:space-between;align-items:baseline;gap:7px;border-bottom:1px solid var(--line);padding:8px 0;font-size:14px}
+#camdenRoom .pair b {text-align:right;flex-shrink:0}
+#camdenRoom .score {background:var(--mint);padding:15px;border-radius:6px;margin:13px 0 8px}
+#camdenRoom .score small, #camdenRoom .tag {color:#406157;font-size:11px;letter-spacing:1.1px}
+#camdenRoom .num {font-size:31px;display:block;margin:3px 0 4px;font-variant-numeric:lining-nums tabular-nums}
+#camdenRoom .negative, #camdenRoom .warning {color:var(--wine)}
+#camdenRoom .warning {background:#f7e9d8;padding:12px 14px;border-radius:5px;font-size:14px}
+#camdenRoom hr {border:none;border-top:1px solid var(--line);margin:15px 0}
+#camdenRoom .below {margin-top:16px}
+#camdenRoom .textlink, #camdenRoom a {color:#21574d;text-underline-offset:3px;text-decoration-thickness:1px;font-weight:550}
+#camdenRoom .textlink {border:0;background:transparent;text-decoration:underline;padding:6px 0;font-size:14px}
+#camdenRoom .actions {margin-top:16px}
+#camdenRoom .tiny {font-size:12px;color:var(--gray)}
+#camdenRoom .roomFoot {padding-block:16px 30px;border-top:1px solid var(--line)}
+#camdenRoom .spaced {margin:10px 0}
+#camdenRoom .supp {display:block;color:var(--gray);font-size:13px;margin-top:6px}
+#camdenRoom #map {height:397px;isolation:isolate;border-radius:7px;background-color:#e8ede2;background-image:linear-gradient(0deg,#637e6417 1px,transparent 1px),linear-gradient(90deg,#637e6417 1px,transparent 1px);background-size:35px 35px}
+#camdenRoom .leaflet-marker-icon.pin {color:var(--white);background:var(--ink);border:2px solid var(--white);box-shadow:0 2px 4px #0d251f40;border-radius:50%;display:grid;place-items:center;font:600 14px system-ui}
+#camdenRoom .leaflet-marker-icon.pin.poi {background:#4b6283}
+#camdenRoom .leaflet-marker-icon.pin.chosen {background:#a14120;outline:3px solid #a1412044}
+#camdenRoom .leaflet-tooltip.pinlabel {border:0;box-shadow:0 2px 5px #1d47332a;color:var(--ink);font:600 12px system-ui;padding:4px 7px}
+#camdenRoom .leaflet-control-attribution {max-width:100%;white-space:normal;font-size:10px!important}
+#camdenRoom .leaflet-tile-pane {filter:saturate(.65);opacity:.85}
+#camdenRoom .leaflet-container {font-family:inherit}
+#camdenRoom .leaflet-container a {color:#244e44}
+#camdenRoom .pickers {display:flex;flex-wrap:wrap;gap:6px}
+#camdenRoom .pickers button {font-size:13px;padding:7px 9px}
+#camdenRoom .pickers button[aria-pressed=true] {background:var(--ink);color:white}
+#camdenRoom #siteInfo h2 {margin:7px 0}
+#camdenRoom .mapSub {padding-top:8px;font-size:14px}
+#camdenRoom #siteInfo a {font-size:13px}
+#camdenRoom .nearby {display:flex;gap:9px;align-items:baseline;justify-content:space-between;width:100%;border:0;border-radius:0;border-bottom:1px solid var(--line);padding:8px 0;text-align:left}
+#camdenRoom .nearby span {flex-shrink:0;color:var(--gray);font-size:13px}
+#camdenRoom #research .cards {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#camdenRoom #research .pane {padding:16px;display:grid;gap:5px}
+#camdenRoom .cards a {overflow-wrap:anywhere;font-size:16px}
+#camdenRoom #paper {display:none}
+#camdenRoom select {background-color:var(--white)}
+#camdenRoom .banner {border-left:3px solid #c78e48;font-size:14px;padding:8px 12px;background:#f5eedc}
+@media(max-width:930px){
+#camdenRoom .grid {grid-template-columns:1fr 1fr}
+#camdenRoom .decklayout {grid-template-columns:1fr}
+#camdenRoom .decklayout aside {grid-template-columns:1fr 1fr}
+#camdenRoom .maplayout {grid-template-columns:1fr 1fr}
+#camdenRoom .ccbody, #camdenRoom nav, #camdenRoom .roomFoot {padding-inline:20px}
+#camdenRoom .pane {padding:17px}
+#camdenRoom .bar {gap:6px}
+#camdenRoom nav {gap:13px}
+#camdenRoom nav button {font-size:13px}}
+@media(max-width:700px){
+#camdenRoom .grid, #camdenRoom .cols, #camdenRoom .decklayout aside, #camdenRoom .maplayout, #camdenRoom #research .cards {grid-template-columns:minmax(0,1fr)}
+#camdenRoom .ccbody, #camdenRoom nav, #camdenRoom .roomFoot {padding-inline:14px}
+#camdenRoom .wordmark {font-size:21px}
+#camdenRoom header>div {gap:4px;padding-block:12px}
+#camdenRoom header small {font-size:10px}
+#camdenRoom h1 {font-size:27px}
+#camdenRoom h2 {font-size:22px}
+#camdenRoom .ccbody {padding-block:17px}
+#camdenRoom #map {height:310px}
+#camdenRoom nav {display:grid;grid-template-columns:repeat(5,auto);gap:5px;justify-content:space-between}
+#camdenRoom nav button {font-size:13px}
+#camdenRoom .wideword {display:none}
+#camdenRoom button, #camdenRoom select, #camdenRoom .textlink, #camdenRoom .toggle, #camdenRoom input[type=search], #camdenRoom input[type=range], #camdenRoom .pickers button {min-height:44px}
+#camdenRoom input, #camdenRoom select, #camdenRoom input[type=search] {font-size:16px}
+#camdenRoom .pane {padding:15px}
+#camdenRoom .head {margin-bottom:13px}
+#camdenRoom .bar select {flex-basis:100%}
+#camdenRoom .field {font-size:14px}
+#camdenRoom .num {font-size:28px}
+#camdenRoom .head p {font-size:13px}
+#camdenRoom .pickers {gap:6px}
+#camdenRoom #jumpcard {grid-row:1}
+#camdenRoom .pair {font-size:13px}
+#camdenRoom #research input {flex-basis:100%}
+#camdenRoom .actions {gap:7px}
+#camdenRoom .leaflet-tooltip.pinlabel {font-size:11px}
+#camdenRoom .between {gap:7px}}
+@media(max-width:360px){
+#camdenRoom nav button {font-size:12px;padding-inline:0}
+#camdenRoom nav {gap:3px}
+#camdenRoom .ccbody, #camdenRoom nav, #camdenRoom .roomFoot {padding-inline:10px}
+#camdenRoom .pane {padding:12px}
+#camdenRoom button {padding-inline:10px}
+#camdenRoom .field {font-size:13px}
+#camdenRoom .pickers button {font-size:12px}}
+#camdenRoom .compareline {margin:12px 0 13px;border-block:1px solid var(--line);padding-block:3px}
+#camdenRoom .compareline .textlink {font-size:13px}
+#camdenRoom .compareline .note {font-size:12px}
+#camdenRoom .comparison table {font-size:14px;width:100%;border-collapse:collapse;table-layout:fixed;margin-bottom:10px;font-variant-numeric:tabular-nums}
+#camdenRoom .comparison th, #camdenRoom .comparison td {padding:6px;text-align:right;border-top:1px solid var(--line);overflow-wrap:anywhere}
+#camdenRoom .comparison th:first-child, #camdenRoom .comparison td:first-child {text-align:left}
+#camdenRoom .comparison td:last-child {background:#e6eee7}
+#camdenRoom .comparison th {font-weight:550}
+#camdenRoom .comparison td:first-child {width:38%}
+@media(max-width:480px){
+#camdenRoom .comparison table {font-size:12px}
+#camdenRoom .comparison th, #camdenRoom .comparison td {padding:5px 2px}
+#camdenRoom .compareline .between {gap:1px}
+#camdenRoom .compareline .note {display:none}}
+
+#camdenRoom, #ccFacility, #camdenRoom #map {scroll-margin-top:calc(var(--header-height) + 6px)}
+#camdenRoom {--ink:#133d33;--gray:#425d52;--shine:#775024}
+#camdenRoom :focus-visible {outline:3px solid #b05a17;outline-offset:2px}
+#camdenRoom h1 {text-shadow:none}
+#camdenRoom .eyebrow {margin-bottom:5px}
+#camdenRoom a {text-decoration:underline}
+#camdenRoom .ccJump {margin-left:auto;font-size:14px}
+#camdenRoom .roomIntro {padding:35px max(20px,calc((100vw - 1152px)/2))}
+#camdenRoom .roomIntro p {margin-top:9px}
+#camdenRoom .shareActions, #ccFacility .wrap, #ccFacility nav {display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+#camdenRoom .roomFoot {padding-block:16px 22px}
+#camdenRoom .roomFoot p {margin-top:12px}
+#camdenRoom #shareUrl {width:100%;border:1px solid var(--line);padding:10px;margin:10px 0}
+#camdenRoom #slideImg {height:auto;max-height:none;background:var(--ink)}
+#camdenRoom #slideBackup {background:#123d33;color:#fffbef;padding:30px;max-height:80vh;overflow:auto}
+#camdenRoom #slideBackup p {white-space:pre-wrap;overflow-wrap:anywhere;margin-top:12px}
+#camdenRoom #stage:fullscreen #slideImg {height:100%;max-height:100vh}
+#camdenRoom #stage.expanded {position:fixed;inset:0;z-index:1200;background:var(--ink);display:flex;align-items:center}
+#camdenRoom #stage.expanded #slideImg {height:100%;object-fit:contain}
+#camdenRoom #stage.expanded .float,#camdenRoom #stage:fullscreen .float {position:absolute;right:12px;bottom:12px;opacity:.88;display:flex;gap:6px}
+#camdenRoom #stage .float button {min-width:46px;font-weight:600}
+#camdenRoom #slideTools #selSlide {order:2}
+#camdenRoom #slideTools button.dark {order:3}
+#camdenRoom .bar>* {min-width:0}
+#camdenRoom #quick button {padding-inline:10px}
+#camdenRoom .nearby {color:var(--ink)}
+#camdenRoom .leaflet-control a {text-decoration:none}
+#camdenRoom .leaflet-container img.leaflet-tile {max-width:none}
+#camdenRoom input[type=range] {accent-color:#153e35}
+#camdenRoom #map .leaflet-control-attribution a {font-size:11px}
+#camdenRoom #map {z-index:0}
+#camdenRoom table {color:var(--ink)}
+#camdenRoom .price {font-variant-numeric:tabular-nums}
+#camdenRoom .head p {line-height:1.52}
+#camdenRoom .head .bar {max-width:100%}
+#ccFacility {background:var(--navy-deep);padding:24px 0;border-bottom:1px solid #ffffff2a}
+#ccFacility .wrap {justify-content:space-between}
+#ccFacility h2 {font:normal 26px Georgia,serif;margin:0;color:var(--ivory)}
+#ccFacility p {font:600 11px/1.4 system-ui;letter-spacing:1.5px;text-transform:uppercase;color:#f3ce8b;margin-bottom:5px}
+#ccFacility a {font:500 14px system-ui;text-decoration:underline;text-underline-offset:4px;padding-block:10px}
+@media (max-width: 930px) {
+ #camdenRoom nav {column-gap:12px}
+ #camdenRoom .ccJump {font-size:13px}
+ #camdenRoom .grid>*:last-child {grid-column:1/-1}
+}
+@media (max-width: 745px) {
+ #camdenRoom .wideword {display:none}
+ #camdenRoom .ccJump {display:none}
+ #camdenRoom nav {display:flex;justify-content:space-between;gap:4px}
+ #camdenRoom .bar select {font-size:16px}
+ #camdenRoom #slideTools #selSlide {order:0;flex:1 0 100%;width:100%}
+ #camdenRoom #slideTools {justify-content:space-between}
+ #camdenRoom #slideTools button {flex:1}
+ #camdenRoom .head .bar {display:grid;grid-template-columns:minmax(0,1fr) auto;width:100%}
+ #camdenRoom #playlist {width:100%;min-width:0}
+ #camdenRoom .chapter {font-size:14px}
+ #camdenRoom .roomFoot {padding-inline:15px}
+ #camdenRoom .shareActions {gap:8px}
+ #camdenRoom .comparison table {font-size:12px}
+ #camdenRoom .comparison th,#camdenRoom .comparison td {width:33%;font-variant-numeric:tabular-nums}
+ #camdenRoom .ccbody {padding-block:17px}
+ #camdenRoom .maplayout .bar #focus {width:100%}
+ #ccFacility nav {gap:13px}
+}
+@media(prefers-reduced-motion:reduce){html:has(#camdenRoom){scroll-behavior:auto}}
+@media print {
+ #ccFacility,#camdenRoom {display:none!important}
+ .print-camden #investmentPlan,.print-camden #camdenRoom #camdenApp>*:not(#paper){display:none!important}
+ .print-camden #camdenRoom,.print-camden #camdenRoom #paper {display:block!important;color:#14382f;background:white}
+ .print-camden #camdenRoom h1 {font-size:26px}
+ .print-camden #camdenRoom h2 {font-size:18px;margin-top:12px}
+ .print-camden #camdenRoom p {font-size:12px;margin:4px 0}
+ .print-camden #camdenRoom .pair {font-size:12px;padding:3px 0}
+}
+/* Fallback spacing for older embedded browsers without flex gap or logical padding. */
+@supports not (padding-block: 1px) {
+ #camdenRoom .ccbody {padding-top:22px;padding-bottom:22px}
+ #camdenRoom .roomFoot {padding-top:12px;padding-bottom:22px}
+ #camdenRoom .bar>* + *, #camdenRoom .pickers>*, #camdenRoom .shareActions>*, #camdenRoom .row>* {margin-right:6px;margin-bottom:4px}
+ #camdenRoom #slideTools button:first-of-type {margin-right:6px}
+ #camdenRoom .head .bar {margin-top:8px}
+ #ccFacility nav a {margin-right:12px}
+ @media(min-width:746px) {#camdenRoom nav button+button {margin-left:20px}}
+ @media(max-width:700px) {#camdenRoom .ccbody,#camdenRoom nav,#camdenRoom .roomFoot {padding-left:14px;padding-right:14px}}
+}
+#camdenRoom .chapter {gap:8px}
+#camdenRoom .cc-mobile-link{display:none}
+@media (max-width:745px){
+ #camdenRoom .cc-mobile-link{display:inline-block;margin:10px 0 0;padding:8px 0;font-size:14px}
+}
